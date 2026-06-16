@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import { computed, ref } from 'vue'
 import { authService } from '@/services/auth.service'
-import { authApi, coreApi } from '@/services/api'
+import { authApi, coreApi, comprasApi } from '@/services/api'
 import type { User } from '@/types/api'
 
 export const useAuthStore = defineStore('auth', () => {
@@ -14,6 +14,7 @@ export const useAuthStore = defineStore('auth', () => {
     const header = jwt ? `Bearer ${jwt}` : ''
     authApi.defaults.headers.common['Authorization'] = header
     coreApi.defaults.headers.common['Authorization'] = header
+    comprasApi.defaults.headers.common['Authorization'] = header
   }
 
   async function login(email: string, password: string) {

@@ -691,6 +691,31 @@ const router = createRouter({
         title: 'Rtl Mode'
       },
       component: () => import('@/views/layout/rtl-mode/index.vue')
+    },
+    // ── Compras ───────────────────────────────────────────────────────────────
+    {
+      path: '/compras/proveedores',
+      name: 'Proveedores',
+      meta: { title: 'Proveedores' },
+      component: () => import('@/views/compras/proveedores/index.vue')
+    },
+    {
+      path: '/compras/sucursales',
+      name: 'Sucursales',
+      meta: { title: 'Sucursales' },
+      component: () => import('@/views/compras/sucursales/index.vue')
+    },
+    {
+      path: '/compras/productos',
+      name: 'Productos Compras',
+      meta: { title: 'Productos' },
+      component: () => import('@/views/compras/productos/index.vue')
+    },
+    {
+      path: '/compras/compras',
+      name: 'Compras',
+      meta: { title: 'Compras' },
+      component: () => import('@/views/compras/compras/index.vue')
     }
   ]
 })

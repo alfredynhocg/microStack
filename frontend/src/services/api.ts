@@ -10,3 +10,4 @@ function createApiInstance(baseURL: string): AxiosInstance {
 
 export const authApi = createApiInstance(import.meta.env.VITE_AUTH_SERVICE_URL as string)
 export const coreApi = createApiInstance(import.meta.env.VITE_CORE_SERVICE_URL as string)
+export const comprasApi = createApiInstance(import.meta.env.VITE_COMPRAS_SERVICE_URL as string)
